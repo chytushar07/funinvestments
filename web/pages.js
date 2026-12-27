@@ -663,7 +663,7 @@ const cell = v => (v === true ? html`<span class="ok" aria-label="Included">✓<
 const toConnect = () => { go('account'); setTimeout(() => document.getElementById('connect-claude')?.scrollIntoView({ behavior: 'smooth' }), 150); };
 
 // Product trailer (YouTube, privacy-enhanced embed).
-const TRAILER = 'https://www.youtube-nocookie.com/embed/6TUytGSzSUw?rel=0&modestbranding=1&playsinline=1';
+const TRAILER = 'https://www.youtube-nocookie.com/embed/hEu1AEoKkg4?rel=0&modestbranding=1&playsinline=1';
 
 export function About() {
   const S = store.S, P = S.planInfo, pro = S.plan === 'pro';
